@@ -14,7 +14,7 @@ def maxval(some_list):
       max_val = val
   return max_val
 ```
-test
+
 
 Modify this function to write a function, for_for_all, which loops through a list to determine if all elements in the list are less than 6.  Check your code using some_list=[1,5,3,4] and some_list=[5,3,7,5] in addition to some examples you create.  Then, modify that function to write a function, for_for_some, which will return True if at least one element in a list is less than 6.  Test on [7,8,7,9] and [7,2,5,8].  Hint: the first is equivalent to checking A and B and C and D and... and the second is equivalent to checking A or B or C or D or...
 
@@ -28,6 +28,7 @@ mistakes_made: the number of incorrect guessed they've made so far (int)
 For now, set secret_word to be "claptrap".  Once we've finished out program and got it working, then we'll change the secret_word to be get_word(), a function that pulls a random word from the file words.txt.  This function is already defined for you.  (This is called incremental programming-instead of trying to get everything right the first time, we'll get the basic program working then incrementally add small portions of the code.)  "claptrap" was selected because it's reasonably long and has duplicate letters.  Hopefully that will allow us to catch any bugs we might make.
 
 Question: why can't we used len(letters_guessed) for mistakes_make?
+Answer: you have to have it set to zero first because when you start the game you have made 0 mistakes. If you set mistakes_make to len(letters_guessed) then you would get the letters guessed that are incorrect and correct. len(letters_guessed) counts all of the letters guessed no matter if it was right and wrong. mistakes_make should only count the wrong ones.
 
 Note the constant variable underneath the helper code sets MAX_GUESSES=6.  Constant just means that we won't change it.  This isn't enforced so be careful not to accidentally change the value of MAX_GUESSES.  We can decide at the end to change this if we'd like to change the difficulty of the game.
 

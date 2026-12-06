@@ -82,13 +82,15 @@ def print_guessed():
 
 def play_hangman():
     # Actually play the hangman game
-    global secret_word
-    global letters_guessed
+    global secret_word                      #string, the word they are trying to guess
+    global letters_guessed                  #list of letters they have guessed so far
     # Put the mistakes_made variable here, since you'll only use it in this function
-    mistakes_made = 0
+    mistakes_made = 0           #a count of wrong guesses they have made so far int
 
     # Update secret_word. Don't uncomment this line until you get to Step 8.
     # secret_word  = get_word()
 
     ####### YOUR CODE HERE ######
+    secret_word = 'claptrap'
+    
     return None
