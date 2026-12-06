@@ -14,7 +14,7 @@ def maxval(some_list):
       max_val = val
   return max_val
 ```
-
+test
 
 Modify this function to write a function, for_for_all, which loops through a list to determine if all elements in the list are less than 6.  Check your code using some_list=[1,5,3,4] and some_list=[5,3,7,5] in addition to some examples you create.  Then, modify that function to write a function, for_for_some, which will return True if at least one element in a list is less than 6.  Test on [7,8,7,9] and [7,2,5,8].  Hint: the first is equivalent to checking A and B and C and D and... and the second is equivalent to checking A or B or C or D or...
 
