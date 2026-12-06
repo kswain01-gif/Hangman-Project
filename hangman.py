@@ -16,15 +16,15 @@ def load_words():
     Depending on the size of the word list, this function may
     take a while to finish.
     """
-    print "Loading word list from file..."
+    print ("Loading word list from file...")                    # had to add the missing parenethesis ()
     # inFile: file
-    inFile = open(WORDLIST_FILENAME, 'r', 0)
+    inFile = open(WORDLIST_FILENAME, 'r')                       # was getting error, had to remove 0
     # line: string
     line = inFile.readline()
     # wordlist: list of strings
-    wordlist = split(line)
-    print "  ", len(wordlist), "words loaded."
-    print 'Enter play_hangman() to play a game of hangman!'
+    wordlist = line.split()                                     # also got error here, had to fix format to line.split() 
+    print ("  ", len(wordlist), "words loaded.")                # had to add the missing parenethesis ()
+    print ("Enter play_hangman() to play a game of hangman!")   # had to add the missing parenethesis ()
     return wordlist
 
 # actually load the dictionary of words and point to it with 
