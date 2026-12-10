@@ -51,6 +51,11 @@ Let's start writing code!  Here's out approach: we'll write functions to take ca
 # Problem 4
 What lines of code will take you from list1=['H','e','a','r'] to string1=hear?  Hint: we've talked about string methods like .lower but you might want to look up a method called .join
 
+Answer:I looked .join up and from what I am understanding, it is a python built in function that is going to take any iterable, so like a list, and it is going to combine all of its elements into a string. The format is seperator.join(iterable). The seperator is what going between the elements once they are all combined, iterable is going to be the list.
+
+    list1=['H','e','a','r']
+    string1="".join(list1).lower()
+
 # Problem 5
 Now define the function print_guessed() that returns a string that contains the word with a dash '-' in place of letters not guessed yet.  For example, if the letters_guessed variable has value [], print_guessed() will print '--------'.  If the letters_guessed variable has the value ['a','l','m','c','e','t','r','p','n'], print_guessed() will print 'claptrap'.  Hint: there are a lot of ways to go about this.  One way is to iterate through secret_word and append the character you want to print to a list.  Then use the join function to change the list into a string: your last line will look something like return ''.join(character_list)
 
