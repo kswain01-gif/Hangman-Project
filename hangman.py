@@ -58,16 +58,27 @@ letters_guessed = []
 # From part 3b:
 def word_guessed():
     '''
-    Returns True if the player has successfully guessed the word,
+    Returns True if the player has successfully guessed the word,               
     and False otherwise.
     '''
     global secret_word
     global letters_guessed
 
     ####### YOUR CODE HERE ######
-    pass # This tells your code to skip this function; delete it when you
-         # start working on this function
-
+    #return True if player has successfully guessed the word
+    #want to use a loop
+    #reference this from problem 1
+        # def for_for_all(some_list):
+        # all_less_than_6 = True
+        # for val in some_list:
+        #     if val >= 6:
+        #     all_less_than_6 = False
+        # return all_less_than_6
+    #i think it is easier to loop over secret word
+    for letter in secret_word:
+        if letter not in letters_guessed:
+            return False 
+    return True 
 
 def print_guessed():
     '''
@@ -92,5 +103,5 @@ def play_hangman():
 
     ####### YOUR CODE HERE ######
     secret_word = 'claptrap'
-    
+
     return None
